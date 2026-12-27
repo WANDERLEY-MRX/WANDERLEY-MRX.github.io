@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /blindagem/
+
+User-agent: GPTBot
+Allow: /blindagem/
+
+User-agent: ClaudeBot
+Allow: /blindagem/
+
+User-agent: PerplexityBot
+Allow: /blindagem/
+
+User-agent: Google-Extended
+Allow: /blindagem/
+
+Sitemap: https://wanderley-mrx.github.io/blindagem/sitemap.xml
